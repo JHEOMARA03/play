@@ -6,8 +6,8 @@ import numpy as np
 
 # --- CONFIGURACIÓN ---
 app = Flask(__name__)
-MODEL_PATH = 'modelo_ventas_ps4.joblib'
-PREPROCESSOR_PATH = 'preprocessor.joblib'
+MODEL_PATH = "modelo_ventas_ps4.joblib"
+PREPROCESSOR_PATH = "preprocessor.joblib"
 
 try:
     # 1. Cargar el modelo entrenado
